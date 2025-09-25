@@ -18,6 +18,7 @@ const SliderSkill = () => {
     swipeToSlide: true,
     responsive: [
       {
+<<<<<<< HEAD
         breakpoint: 1280, // xl
         settings: { slidesToShow: 4 },
       },
@@ -31,6 +32,21 @@ const SliderSkill = () => {
       },
       {
         breakpoint: 480, // sm
+=======
+        breakpoint: 1280, 
+        settings: { slidesToShow: 4 },
+      },
+      {
+        breakpoint: 1024,
+        settings: { slidesToShow: 3 },
+      },
+      {
+        breakpoint: 768, 
+        settings: { slidesToShow: 2 },
+      },
+      {
+        breakpoint: 480, 
+>>>>>>> 7cee3e7bf8584164d1b6646babd2476fa7ad2e02
         settings: { slidesToShow: 1 },
       },
       {
